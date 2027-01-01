@@ -8,6 +8,12 @@ Built with [Make](https://www.make.com), the OpenAI API and a custom Python rend
 
 *Sample layouts rendered by this project. Photo: Rachel Michetti (CC0), upscaled by the renderer.*
 
+## Who it is for
+
+Small businesses, creators and people learning automation who want a free, working example of a responsible AI content pipeline. You can study it, reuse parts of it or adapt it to your own channels.
+
+The project is new and maintained by [Svitlana Peregenchuk](https://github.com/Svitlana-Peregenchuk). Questions and ideas are welcome in Issues.
+
 ## What it does
 
 - **One task, several formats.** Instagram post, carousel, 5 to 10 Stories, Reel, Facebook post and Telegram post.
