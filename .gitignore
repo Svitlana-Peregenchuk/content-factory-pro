@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+preview/
+node_modules/
+# model files are downloaded while the Docker image is built
+*.pth
+*.onnx
+# Make blueprints contain connection names and webhook ids: clean them before sharing
+*.blueprint.json
