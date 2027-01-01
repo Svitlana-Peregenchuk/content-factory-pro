@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "name": "content-factory-render",
+  "title": "Content Factory Render",
+  "version": "1.0",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "input": {
+    "title": "Render job",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+      "store": {
+        "title": "Source storage",
+        "type": "string",
+        "description": "Key-value store that the kvs:// sources are read from",
+        "editor": "textfield",
+        "resourceType": "keyValueStore",
+        "resourcePermissions": ["READ"]
+      },
+      "items": {
+        "title": "Items",
+        "type": "array",
+        "description": "List of jobs. Supported types: story, carousel, reel, preview, search",
+        "editor": "json"
+      }
+    },
+    "required": ["items"]
+  }
+}
